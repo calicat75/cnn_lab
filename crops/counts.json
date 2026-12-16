@@ -1,0 +1,17 @@
+{
+  "train": {
+    "door": 6354,
+    "window": 4853,
+    "zone": 6544
+  },
+  "valid": {
+    "door": 573,
+    "window": 433,
+    "zone": 567
+  },
+  "test": {
+    "door": 355,
+    "window": 281,
+    "zone": 384
+  }
+}

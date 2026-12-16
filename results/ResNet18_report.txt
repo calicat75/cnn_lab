@@ -1,0 +1,9 @@
+              precision    recall  f1-score   support
+
+        door       0.93      0.92      0.92       355
+      window       0.91      0.91      0.91       281
+        zone       0.93      0.94      0.94       384
+
+    accuracy                           0.92      1020
+   macro avg       0.92      0.92      0.92      1020
+weighted avg       0.92      0.92      0.92      1020
